@@ -1,0 +1,11 @@
+{
+  "java.project.sourcePaths": [
+    "Algorithms/1",
+    "Algorithms/2",
+    "Algorithms/3",
+    "Algorithms/4",
+    "Algorithms/5"
+  ],
+  "java.project.outputPath": "bin",
+  "java.debug.settings.onBuildFailureProceed": false
+}
